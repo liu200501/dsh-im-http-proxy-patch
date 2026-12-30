@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM proxy override",
+    "description": "Routes the IM bundle's isolated http traffic through a local HTTP proxy.",
+    "detail": "docs/DETAIL.md"
+  }
+}

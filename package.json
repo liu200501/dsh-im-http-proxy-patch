@@ -1,0 +1,26 @@
+{
+  "name": "@local/im-http-proxy-patch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Override the IM bundle's isolated http service to route IM traffic through a local HTTP proxy.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./icon.svg"
+}

@@ -1,0 +1,6 @@
+# 覆盖内置 IM bundle 中隔离的 im-http 服务：把 IM 全部联网请求改走本地代理。
+# config 整体替换，必须保留 timeout，否则超时配置会丢失。
+- id: im-http
+  config:
+    timeout: 120000
+    proxyAgent: 'http://127.0.0.1:10808'

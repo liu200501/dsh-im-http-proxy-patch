@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IM 代理覆盖",
+    "description": "将 IM 功能隔离的 http 流量经本地 HTTP 代理转发。",
+    "detail": "docs/DETAIL.md"
+  }
+}
